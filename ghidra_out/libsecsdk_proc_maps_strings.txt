@@ -1,0 +1,9 @@
+DAT_0016a140	raw=2060637d703b6673	decoded=/proc/se
+DAT_0016a148	raw=7b7e36777a6c6e	decoded=lf/maps
+DAT_0016a0d0	raw=3872670d044e5b04	decoded=%lx-%lx 
+DAT_0016a0d8	raw=001254080c00530c	decoded=%4s %*x 
+DAT_0016a0e0	raw=0804570a14184b14	decoded=%*x:%*x 
+DAT_0016a0e8	raw=101c531d	decoded=%*d%
+DAT_0016a0ec	raw=57	decoded=n
+combined_proc_maps=/proc/self/maps
+combined_format=%lx-%lx %4s %*x %*x:%*x %*d%n

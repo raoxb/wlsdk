@@ -1,0 +1,7 @@
+key_bytes: 01 02 03 04 05 06 07 08
+0016a350	com/netease/nis/wrapper/MyJni
+0016a320	/AndroidManifest.xml
+0016a2a0	java/lang/Class
+0016a400	()Ljava/lang/String;
+0016a430	/proc/self/exe
+0016a440	/proc/self/maps

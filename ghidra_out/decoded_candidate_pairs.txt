@@ -1,0 +1,7 @@
+candidate_pairs (content_addr -> q0/q1):
+0x69d40	q0=0x1350	q1=0x1350	proc	key=0x50	elf=-1 alt=-1 zero256=0 printable=0.42 ins= junk= mn0=
+0x69dc8	q0=0x1350	q1=0x15b38	proc	key=0x38	elf=-1 alt=-1 zero256=2 printable=0.39 ins= junk= mn0=
+0x69e68	q0=0x175a8	q1=0x16008	proc	key=0x08	elf=-1 alt=-1 zero256=1 printable=0.36 ins= junk= mn0=
+0x69fd0	q0=0x175b8	q1=0x3070	proc	key=0x70	elf=-1 alt=-1 zero256=0 printable=0.39 ins= junk= mn0=
+0x69fd8	q0=0x3070	q1=0x179e0	proc	key=0xe0	elf=-1 alt=-1 zero256=1 printable=0.34 ins= junk= mn0=
+0x6b5c0	q0=0x63310	q1=0x2214	text	key=0x14	elf=-1 alt=-1 zero256=43 printable=0.14 ins=128 junk=0 mn0=sub

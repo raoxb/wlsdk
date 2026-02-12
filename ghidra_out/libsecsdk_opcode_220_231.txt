@@ -1,0 +1,32 @@
+opcode 220
+  (no hits)
+opcode 221
+  (no hits)
+opcode 222
+  (no hits)
+opcode 223
+  (no hits)
+opcode 224
+  FUN_00156fe0 00156fe0 count=3
+  FUN_0015bbdc 0015bbdc count=3
+  FUN_0015c900 0015c900 count=2
+  FUN_00157450 00157450 count=1
+  FUN_001577ec 001577ec count=1
+  FUN_00158370 00158370 count=1
+  FUN_00159750 00159750 count=1
+  FUN_0015c300 0015c300 count=1
+  FUN_0015e368 0015e368 count=1
+opcode 225
+  (no hits)
+opcode 226
+  (no hits)
+opcode 227
+  (no hits)
+opcode 228
+  (no hits)
+opcode 229
+  (no hits)
+opcode 230
+  (no hits)
+opcode 231
+  (no hits)

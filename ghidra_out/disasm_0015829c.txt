@@ -1,0 +1,40 @@
+0015829c	sub	sub sp,sp,#0x10
+001582a0	sxtw	sxtw x1,w1
+001582a4	str	str x30,[sp]
+001582a8	bl	bl 0x001577ec
+001582ac	ldr	ldr x30,[sp]
+001582b0	sxtw	sxtw x0,w0
+001582b4	add	add sp,sp,#0x10
+001582b8	ret	ret
+001582bc	adrp	adrp x8,0x169000
+001582c0	sub	sub sp,sp,#0x60
+001582c4	ldr	ldr x8,[x8, #0xe30]
+001582c8	stp	stp x25,x30,[sp, #0x30]
+001582cc	stp	stp x19,x20,[sp]
+001582d0	stp	stp x21,x22,[sp, #0x10]
+001582d4	stp	stp x23,x24,[sp, #0x20]
+001582d8	mov	mov w24,w1
+001582dc	add	add x19,sp,#0x58
+001582e0	ldr	ldr x1,[x8]
+001582e4	mov	mov x25,x0
+001582e8	mov	mov x0,x19
+001582ec	mov	mov x23,x2
+001582f0	mov	mov w22,w3
+001582f4	mov	mov w21,w4
+001582f8	ldr	ldr w1,[x1, #0xa4]
+001582fc	mov	mov w20,w5
+00158300	str	str x6,[sp, #0x48]
+00158304	cmp	cmp w1,wzr
+00158308	cset	cset w1,ne
+0015830c	bl	bl 0x0015f3a8
+00158310	adrp	adrp x8,0x169000
+00158314	ldr	ldr x7,[sp, #0x48]
+00158318	adrp	adrp x9,0x158000
+0015831c	mov	mov x1,x25
+00158320	sxtw	sxtw x2,w24
+00158324	mov	mov x3,x23
+00158328	ldr	ldr x8,[x8, #0xfb0]
+0015832c	mov	mov w4,w22
+00158330	sxtw	sxtw x5,w21
+00158334	sxtw	sxtw x6,w20
+00158338	add	add x9,x9,#0x29c

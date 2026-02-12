@@ -1,0 +1,14 @@
+key_bytes: 01 02 03 04 05 06 07 08
+0016a3a0	android/app/ActivityThread
+0016a1b0	currentActivityThread
+0016a3c0	()Landroid/app/ActivityThread;
+0016a160	android/os/Build$VERSION
+0016a1d0	SDK_INT
+0016a310	I
+0016a2b0	mBoundApplication
+0016a200	Landroid/app/ActivityThread$AppBindData;
+0016a180	appInfo
+0016a2e0	Landroid/content/pm/ApplicationInfo;
+0016a370	android/content/pm/PackageItemInfo
+0016a2d0	packageName
+0016a190	Ljava/lang/String;

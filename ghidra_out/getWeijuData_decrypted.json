@@ -1,0 +1,110 @@
+[
+            {
+                "packageName": "com.whatsapp",
+                "weight": 100
+            },
+            {
+                "packageName": "com.instagram.android",
+                "weight": 100
+            },
+            {
+                "packageName": "com.pinterest",
+                "weight": 100
+            },
+            {
+                "packageName": "com.facebook.katana",
+                "weight": 100
+            },
+            {
+                "packageName": "com.lenovo.anyshare.gps",
+                "weight": 1
+            },
+            {
+                "packageName": "com.snapchat.android",
+                "weight": 100
+            },
+            {
+                "packageName": "com.zhiliaoapp.musically",
+                "weight": 100
+            },
+            {
+                "packageName": "com.netflix.mediaclient",
+                "weight": 100
+            },
+            {
+                "packageName": "com.spotify.music",
+                "weight": 50
+            },
+            {
+                "packageName": "org.telegram.messenger",
+                "weight": 200
+            },
+            {
+                "packageName": "com.linkedin.android",
+                "weight": 1
+            },
+            {
+                "packageName": "com.lemon.lvoverseas",
+                "weight": 1
+            },
+            {
+                "packageName": "com.truecaller",
+                "weight": 1
+            },
+            {
+                "packageName": "net.bat.store",
+                "weight": 1
+            },
+            {
+                "packageName": "cn.wps.moffice_eng",
+                "weight": 1
+            },
+            {
+                "packageName": "com.funbase.xradio",
+                "weight": 1
+            },
+            {
+                "packageName": "com.zhiliaoapp.musically.go",
+                "weight": 100
+            },
+            {
+                "packageName": "com.miui.player",
+                "weight": 1
+            },
+            {
+                "packageName": "com.snaptube.premium",
+                "weight": 1
+            },
+            {
+                "packageName": "com.phonepe.app",
+                "weight": 1
+            },
+            {
+                "packageName": "com.video.fun.app",
+                "weight": 1
+            },
+            {
+                "packageName": "com.farsitel.bazaar",
+                "weight": 1
+            },
+            {
+                "packageName": "com.miui.videoplayer",
+                "weight": 1
+            },
+            {
+                "packageName": "com.sec.android.app.sbrowser",
+                "weight": 10
+            },
+            {
+                "packageName": "com.mi.globalbrowser",
+                "weight": 10
+            },
+            {
+                "packageName": "com.android.browser",
+                "weight": 10
+            },
+            {
+                "packageName": "com.transsion.phoenix",
+                "weight": 10
+            }
+        ]

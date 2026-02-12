@@ -1,0 +1,2 @@
+00149b1c	getMyInstaData	undefined __cdecl getMyInstaData(_JNIEnv * param_1, _jobject * param_2, _jbyteArray * param_3)
+0014a428	getWeijuData	undefined __cdecl getWeijuData(_JNIEnv * param_1, _jobject * param_2, _jbyteArray * param_3)

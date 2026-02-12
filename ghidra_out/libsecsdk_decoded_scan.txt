@@ -1,0 +1,163 @@
+key_bytes: 01 02 03 04 05 06 07 08
+0016a030	libil2cpp.so
+0016a036	ezr(um
+0016a037	ys/tn
+0016a038	p.so
+0016a040	libc++_shared.so
+0016a041	jcd*(^|absbe-r`
+0016a043	f,.\~ody`c+pb
+0016a044	//[levi`*wc
+0016a047	zk`udg/|f
+0016a048	hared.so
+0016a060	libc.so
+0016a061	jcd/pn
+0016a062	`e(qm
+0016a070	libdl.so
+0016a080	libm.so
+0016a081	jcj/pn
+0016a082	`k(qm
+0016a090	libz.so
+0016a091	jc}/pn
+0016a092	`|(qm
+0016a0c0	libandroid.so
+0016a0c1	jcfogs``g/tn
+0016a0c6	tekb(qm
+0016a0c8	id.so
+0016a0c9	g/tn
+0016a100	.3a5505535732c68fab3089f8df24c0dc
+0016a160	android/os/Build$VERSION
+0016a161	meunje fp.Etjmk-UDURJNA
+0016a167	&lr(Cvhcm'WBSPH@G
+0016a168	os/Build$VERSION
+0016a169	p.Etjmk-UDURJNA
+0016a190	Ljava/lang/String;
+0016a191	i`q`,mngd.Tuqhan8
+0016a195	(ijk`*Pyuleb<
+0016a197	hmf(Rwsfgd:
+0016a198	ng/String;
+0016a199	d.Tuqhan8
+0016a1e0	libc.so
+0016a1e1	jcd/pn
+0016a1e2	`e(qm
+0016a200	Landroid/app/ActivityThread$AppBindData;
+0016a201	bocslhk&bqw.Bb{`uhsxWi}lbe#@sqM`meC`w`4
+0016a203	aujji(d{u(D`ynsbq~Qkbdo!FusOnkoAfqb6
+0016a204	vkmh+et|+Egxmrmx}Pl~ae`(EttNmj`Hepe7
+0016a208	/app/ActivityThread$AppBindData;
+0016a209	bqw.Bb{`uhsxWi}lbe#@sqM`meC`w`4
+0016a20b	u(D`ynsbq~Qkbdo!FusOnkoAfqb6
+0016a20c	+Egxmrmx}Pl~ae`(EttNmj`Hepe7
+0016a214	}Pl~ae`(EttNmj`Hepe7
+0016a230	(Ljava/lang/String;)Ljava/net/URL;
+0016a231	Okfwb.chmf(Rwsfgd:.Mi`yh,obu,T]E8
+0016a232	hgpc-bgde)Uvpghm9/Jhcxg%lcr-W\J1
+0016a235	f*gdib,^swbk`>*Amd}d(kfy(PYI<
+0016a237	ebo`.Pu}`mf<(Oknb.idw.Z[O:
+0016a238	ang/String;)Ljava/net/URL;
+0016a239	mf(Rwsfgd:.Mi`yh,obu,T]E8
+0016a23a	e)Uvpghm9/Jhcxg%lcr-W\J1
+0016a23d	swbk`>*Amd}d(kfy(PYI<
+0016a23f	`mf<(Oknb.idw.Z[O:
+0016a240	ng;)Ljava/net/URL;
+0016a241	d:.Mi`yh,obu,T]E8
+0016a242	9/Jhcxg%lcr-W\J1
+0016a245	md}d(kfy(PYI<
+0016a247	b.idw.Z[O:
+0016a248	a/net/URL;
+0016a24d	(PYI<
+0016a260	/system/bin/pm path %s | /system/bin/sed 's/package://'
+0016a261	pxtufl kjo(qn!hwi'$p!s),r~rwdb&ahi.pdk)$r(qbbdhdd=.,&
+0016a263	vs`n"ele*wh#}fqc%"v#q'*x|tqf`(gbk(vfi'"x*wd`ffbn?(*$
+0016a265	bh$gnk,}j%{dsm#(t%w%(vz~s`f*elm"t`o% v,}ff`d``9"("
+0016a267	&ahi.sl/ybuo!&r/u#.txpujd,cno,rjm#&t.s`lbbfb;,.(
+0016a268	bin/pm path %s | /system/bin/sed 's/package://'
+0016a269	jo(qn!hwi'$p!s),r~rwdb&ahi.pdk)$r(qbbdhdd=.,&
+0016a26b	*wh#}fqc%"v#q'*x|tqf`(gbk(vfi'"x*wd`ffbn?(*$
+0016a26d	j%{dsm#(t%w%(vz~s`f*elm"t`o% v,}ff`d``9"("
+0016a26f	ybuo!&r/u#.txpujd,cno,rjm#&t.s`lbbfb;,.(
+0016a270	ath %s | /system/bin/sed 's/package://'
+0016a271	wi'$p!s),r~rwdb&ahi.pdk)$r(qbbdhdd=.,&
+0016a273	%"v#q'*x|tqf`(gbk(vfi'"x*wd`ffbn?(*$
+0016a275	t%w%(vz~s`f*elm"t`o% v,}ff`d``9"("
+0016a277	u#.txpujd,cno,rjm#&t.s`lbbfb;,.(
+0016a278	 /system/bin/sed 's/package://'
+0016a279	,r~rwdb&ahi.pdk)$r(qbbdhdd=.,&
+0016a27b	|tqf`(gbk(vfi'"x*wd`ffbn?(*$
+0016a27d	s`f*elm"t`o% v,}ff`d``9"("
+0016a27f	d,cno,rjm#&t.s`lbbfb;,.(
+0016a280	/bin/sed 's/package://'
+0016a281	ahi.pdk)$r(qbbdhdd=.,&
+0016a283	k(vfi'"x*wd`ffbn?(*$
+0016a285	t`o% v,}ff`d``9"("
+0016a287	m#&t.s`lbbfb;,.(
+0016a288	 's/package://'
+0016a289	$r(qbbdhdd=.,&
+0016a28b	*wd`ffbn?(*$
+0016a28d	ff`d``9"("
+0016a28f	bbfb;,.(
+0016a290	age://'
+0016a291	dd=.,&
+0016a293	?(*$
+0016a2a0	java/lang/Class
+0016a2a1	bwf.o`an,Bk`pr
+0016a2a3	d(ibc`*Hifvp
+0016a2a5	kdeb(Foltv
+0016a2a7	gd.Dmbr|
+0016a2a8	g/Class
+0016a2e0	Landroid/content/pm/ApplicationInfo;
+0016a2e1	bocslhk&`niufo{&sl(@sqc```shloFgen<
+0016a2e3	aujji(fdks`my(uf*FusanfjqnjmDicd>
+0016a2e7	m,bhowda},qj.Bqejbfujna@mgh:
+0016a2e8	/content/pm/ApplicationInfo;
+0016a2e9	`niufo{&sl(@sqc```shloFgen<
+0016a2eb	ks`my(uf*FusanfjqnjmDicd>
+0016a2ef	},qj.Bqejbfujna@mgh:
+0016a2f0	/pm/ApplicationInfo;
+0016a2f1	sl(@sqc```shloFgen<
+0016a320	/AndroidManifest.xml
+0016a322	lbtmkjKklo`gqz(roj
+0016a328	Manifest.xml
+0016a32a	lo`gqz(roj
+0016a330	.xml
+0016a350	com/netease/nis/wrapper/MyJni
+0016a351	ll(ofujhpd(ojr ~q`wqfs DzKih
+0016a357	lbrb.mh|&tsfqsd}&NxMoj
+0016a358	ase/nis/wrapper/MyJni
+0016a359	pd(ojr ~q`wqfs DzKih
+0016a360	wrapper/MyJni
+0016a370	android/content/pm/PackageItemInfo
+0016a371	meunje jlosdmu yn.W``jnnfHsdnHaol
+0016a377	&`niufo{&sl(QbbdhddNuflFgen
+0016a378	content/pm/PackageItemInfo
+0016a379	losdmu yn.W``jnnfHsdnHaol
+0016a37f	&sl(QbbdhddNuflFgen
+0016a380	pm/PackageItemInfo
+0016a381	n.W``jnnfHsdnHaol
+0016a3a0	android/app/ActivityThread
+0016a3a1	meunje hsq(@`ufju~Uksjhg
+0016a3a7	&bqw.Bb{`uhsxWi}lbe
+0016a3a8	app/ActivityThread
+0016a3a9	sq(@`ufju~Uksjhg
+0016a3c0	()Landroid/app/ActivityThread;
+0016a3c1	*Mfogs``g.fqs.Njwhqhwx[aqdfe8
+0016a3c7	fje(`sq H`unwjuv]ksb`g:
+0016a3c8	id/app/ActivityThread;
+0016a3c9	g.fqs.Njwhqhwx[aqdfe8
+0016a400	()Ljava/lang/String;
+0016a401	*Mm`u` ebo`.Pu}`mf<
+0016a403	ofsb"kdeb(Vwnkl>
+0016a408	lang/String;
+0016a409	bo`.Pu}`mf<
+0016a40b	b(Vwnkl>
+0016a430	/proc/self/exe
+0016a431	sshb,rjee.byf
+0016a435	(vnia*fub
+0016a437	log(d{d
+0016a438	lf/exe
+0016a439	e.byf
+0016a440	/proc/self/maps
+0016a441	sshb,rjee.j`sr
+0016a445	(vnia*nlwv
+0016a447	log(lbq|
+0016a448	lf/maps
+0016a449	e.j`sr

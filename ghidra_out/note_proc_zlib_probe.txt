@@ -1,0 +1,3 @@
+candidate offsets: 75
+decompress hits: 1
+off=0x15b38 wbits=-15 out_len=1 sig=None

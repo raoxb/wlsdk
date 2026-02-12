@@ -1,0 +1,4 @@
+Entry Point	EXTERNAL	<none>
+00220460	DATA	<none>
+0020d230	DATA	<none>
+0020bb50	INDIRECTION	<none>

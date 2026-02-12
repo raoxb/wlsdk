@@ -1,0 +1,80 @@
+001555b4	sub	sub sp,sp,#0x150
+001555b8	stp	stp x19,x20,[sp]
+001555bc	adrp	adrp x19,0x169000
+001555c0	str	str x30,[sp, #0x40]
+001555c4	stp	stp x21,x22,[sp, #0x10]
+001555c8	stp	stp x23,x24,[sp, #0x20]
+001555cc	ldr	ldr x19,[x19, #0xe60]
+001555d0	stp	stp x25,x26,[sp, #0x30]
+001555d4	add	add x20,x19,#0xa7
+001555d8	mov	mov x1,x20
+001555dc	mov	mov x0,x20
+001555e0	bl	bl 0x0015fa34
+001555e4	mov	mov x1,x20
+001555e8	bl	bl 0x0015fa14
+001555ec	mov	mov x20,x0
+001555f0	mov	mov x1,#0xd
+001555f4	bl	bl 0x0015fa14
+001555f8	mov	mov x21,x0
+001555fc	mov	mov x1,#0x1f
+00155600	mov	mov x0,x20
+00155604	bl	bl 0x0015fa24
+00155608	mov	mov x1,x0
+0015560c	mov	mov x0,x21
+00155610	bl	bl 0x0015fa34
+00155614	mov	mov x21,x0
+00155618	mov	mov x1,#0x7
+0015561c	mov	mov x0,x20
+00155620	bl	bl 0x0015fa14
+00155624	mov	mov x1,x0
+00155628	mov	mov x0,x21
+0015562c	bl	bl 0x0015fa14
+00155630	mov	mov x1,x0
+00155634	tbnz	tbnz w1,#0x0,0x001557d0
+00155638	bl	bl 0x001572c0
+0015563c	add	add sp,sp,#0x20
+00155640	adrp	adrp x0,0x169000
+00155644	adrp	adrp x23,0x169000
+00155648	adrp	adrp x21,0x169000
+0015564c	ldr	ldr x0,[x0, #0xe30]
+00155650	ldr	ldr x24,[x0]
+00155654	bl	bl 0x00156548
+00155658	ldr	ldr x22,[x23, #0xf90]
+0015565c	mov	mov x0,#0x1a0
+00155660	ldr	ldr x1,[x22, #0xc8]
+00155664	blr	blr x1
+00155668	mov	mov x20,x0
+0015566c	ldr	ldr x3,[x22, #0xa8]
+00155670	mov	mov x2,#0x1a0
+00155674	mov	mov w1,#0x0
+00155678	blr	blr x3
+0015567c	ldr	ldr x0,[x21, #0xe00]
+00155680	ldr	ldr x22,[x0]
+00155684	add	add x22,x22,#0xae
+00155688	mov	mov x1,x22
+0015568c	mov	mov x0,x22
+00155690	bl	bl 0x0015fa34
+00155694	mov	mov x1,x22
+00155698	bl	bl 0x0015fa24
+0015569c	mov	mov x1,x0
+001556a0	mov	mov x22,x0
+001556a4	bl	bl 0x0015fa34
+001556a8	mov	mov x1,x22
+001556ac	bl	bl 0x0015fa14
+001556b0	mov	mov x22,x0
+001556b4	mov	mov x1,#0x11
+001556b8	bl	bl 0x0015fa24
+001556bc	mov	mov x25,x0
+001556c0	mov	mov x1,#0x29
+001556c4	mov	mov x0,x22
+001556c8	bl	bl 0x0015fa14
+001556cc	mov	mov x1,x0
+001556d0	mov	mov x0,x25
+001556d4	bl	bl 0x0015fa34
+001556d8	mov	mov x25,x0
+001556dc	mov	mov x1,#0x9
+001556e0	mov	mov x0,x22
+001556e4	bl	bl 0x0015fa24
+001556e8	mov	mov x1,x0
+001556ec	mov	mov x0,x25
+001556f0	bl	bl 0x0015fa24

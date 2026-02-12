@@ -1,0 +1,80 @@
+0015f340	str	str x30,[sp]
+0015f344	b.eq	b.eq 0x0015f354
+0015f348	ldr	ldr x30,[sp]
+0015f34c	add	add sp,sp,#0x10
+0015f350	ret	ret
+0015f354	adrp	adrp x0,0x16b000
+0015f358	ldr	ldr x7,[x0, #0xb50]
+0015f35c	cbz	cbz x7,0x0015f348
+0015f360	adrp	adrp x0,0x16b000
+0015f364	ldrb	ldrb w0,[x0, #0xb60]
+0015f368	cbz	cbz w0,0x0015f348
+0015f36c	adrp	adrp x0,0x16b000
+0015f370	add	add x6,x0,#0xb10
+0015f374	ldr	ldr x0,[x0, #0xb10]
+0015f378	ldr	ldr x1,[x6, #0x8]
+0015f37c	ldr	ldr x2,[x6, #0x10]
+0015f380	ldr	ldr x3,[x6, #0x18]
+0015f384	ldr	ldr x4,[x6, #0x20]
+0015f388	ldr	ldr x5,[x6, #0x28]
+0015f38c	ldr	ldr x6,[x6, #0x30]
+0015f390	blr	blr x7
+0015f394	adrp	adrp x1,0x16b000
+0015f398	ldr	ldr x30,[sp]
+0015f39c	add	add sp,sp,#0x10
+0015f3a0	str	str x0,[x1, #0xb58]
+0015f3a4	ret	ret
+0015f3a8	strb	strb w1,[x0]
+0015f3ac	ret	ret
+0015f3b0	sub	sub sp,sp,#0x40
+0015f3b4	mov	mov w1,#0x0
+0015f3b8	mov	mov x2,#0x20
+0015f3bc	stp	stp x19,x20,[sp]
+0015f3c0	add	add x19,sp,#0x20
+0015f3c4	adrp	adrp x20,0x16b000
+0015f3c8	mov	mov x0,x19
+0015f3cc	str	str x30,[sp, #0x10]
+0015f3d0	add	add x20,x20,#0xb68
+0015f3d4	bl	bl 0x00155440
+0015f3d8	mov	mov w1,#0x0
+0015f3dc	mov	mov x2,#0x20
+0015f3e0	mov	mov x0,x20
+0015f3e4	bl	bl 0x00155440
+0015f3e8	add	add x0,x19,#0x10
+0015f3ec	bl	bl 0x001571ec
+0015f3f0	mov	mov w3,#0x4
+0015f3f4	mov	mov x1,x19
+0015f3f8	movk	movk w3,#0x4800, LSL #16
+0015f3fc	str	str w3,[sp, #0x20]
+0015f400	adrp	adrp x3,0x15f000
+0015f404	mov	mov x2,x20
+0015f408	add	add x3,x3,#0x338
+0015f40c	mov	mov w0,#0x2
+0015f410	str	str x3,[sp, #0x28]
+0015f414	bl	bl 0x00155410
+0015f418	ldr	ldr x30,[sp, #0x10]
+0015f41c	ldp	ldp x19,x20,[sp]
+0015f420	add	add sp,sp,#0x40
+0015f424	ret	ret
+0015f428	sub	sub sp,sp,#0x50
+0015f42c	stp	stp x19,x30,[sp]
+0015f430	ldrb	ldrb w8,[x0]
+0015f434	cbnz	cbnz w8,0x0015f46c
+0015f438	mov	mov x0,x1
+0015f43c	mov	mov x1,x2
+0015f440	mov	mov x2,x3
+0015f444	mov	mov x3,x4
+0015f448	mov	mov x4,x5
+0015f44c	adrp	adrp x5,0x16b000
+0015f450	ldr	ldr x8,[x5, #0xb50]
+0015f454	mov	mov x5,x6
+0015f458	mov	mov x6,x7
+0015f45c	blr	blr x8
+0015f460	ldp	ldp x19,x30,[sp]
+0015f464	add	add sp,sp,#0x50
+0015f468	ret	ret
+0015f46c	adrp	adrp x19,0x16b000
+0015f470	mov	mov w8,#0x1
+0015f474	str	str x7,[sp, #0x48]
+0015f478	str	str x6,[sp, #0x40]
+0015f47c	str	str x5,[sp, #0x38]

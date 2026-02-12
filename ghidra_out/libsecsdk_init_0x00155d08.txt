@@ -1,0 +1,80 @@
+00155d08	sub	sub sp,sp,#0x40
+00155d0c	stp	stp x19,x20,[sp]
+00155d10	adrp	adrp x20,0x16b000
+00155d14	stp	stp x21,x22,[sp, #0x10]
+00155d18	stp	stp x23,x30,[sp, #0x20]
+00155d1c	ldrb	ldrb w0,[x20, #0x5d1]
+00155d20	add	add x19,x20,#0x5d1
+00155d24	cbz	cbz w0,0x00155da0
+00155d28	adrp	adrp x19,0x169000
+00155d2c	ldr	ldr x19,[x19, #0xe60]
+00155d30	add	add x19,x19,#0xd4
+00155d34	mov	mov x1,x19
+00155d38	mov	mov x0,x19
+00155d3c	bl	bl 0x0015fa34
+00155d40	mov	mov x1,x19
+00155d44	bl	bl 0x0015fa14
+00155d48	mov	mov x19,x0
+00155d4c	mov	mov x1,#0xd
+00155d50	bl	bl 0x0015fa14
+00155d54	mov	mov x20,x0
+00155d58	mov	mov x1,#0x1f
+00155d5c	mov	mov x0,x19
+00155d60	bl	bl 0x0015fa24
+00155d64	mov	mov x1,x0
+00155d68	mov	mov x0,x20
+00155d6c	bl	bl 0x0015fa34
+00155d70	mov	mov x20,x0
+00155d74	mov	mov x1,#0x7
+00155d78	mov	mov x0,x19
+00155d7c	bl	bl 0x0015fa14
+00155d80	mov	mov x1,x0
+00155d84	mov	mov x0,x20
+00155d88	bl	bl 0x0015fa14
+00155d8c	mov	mov x1,x0
+00155d90	tbnz	tbnz w1,#0x0,0x00155e60
+00155d94	bl	bl 0x001572c0
+00155d98	add	add sp,sp,#0x20
+00155d9c	b	b 0x00155e40
+00155da0	adrp	adrp x21,0x169000
+00155da4	ldr	ldr x21,[x21, #0xe60]
+00155da8	add	add x19,x19,x21
+00155dac	mov	mov x1,x19
+00155db0	mov	mov x0,x19
+00155db4	bl	bl 0x0015fa34
+00155db8	mov	mov x1,x19
+00155dbc	bl	bl 0x0015fa14
+00155dc0	mov	mov x19,x0
+00155dc4	mov	mov x1,#0xd
+00155dc8	bl	bl 0x0015fa14
+00155dcc	mov	mov x22,x0
+00155dd0	mov	mov x1,#0x1f
+00155dd4	mov	mov x0,x19
+00155dd8	bl	bl 0x0015fa24
+00155ddc	mov	mov x1,x0
+00155de0	mov	mov x0,x22
+00155de4	bl	bl 0x0015fa34
+00155de8	mov	mov x22,x0
+00155dec	mov	mov x1,#0x7
+00155df0	mov	mov x0,x19
+00155df4	bl	bl 0x0015fa14
+00155df8	mov	mov x1,x0
+00155dfc	mov	mov x0,x22
+00155e00	bl	bl 0x0015fa14
+00155e04	mov	mov x1,x0
+00155e08	tbz	tbz w1,#0x0,0x00155e54
+00155e0c	ldr	ldr x6,[x4, #0x10]
+00155e10	sub	sub sp,sp,#0x10
+00155e14	madd	madd w0,w0,w0,w0
+00155e18	ldr	ldr w4,0x155fc4
+00155e1c	sub	sub sp,sp,#0x10
+00155e20	ret	ret
+00155e24	adrp	adrp x19,0x169000
+00155e28	ldr	ldr x0,[x19, #0xe30]
+00155e2c	ldr	ldr x0,[x0]
+00155e30	str	str x0,[sp, #0x38]
+00155e34	ldr	ldr w0,[x0, #0x8c]
+00155e38	cmp	cmp w0,#0x5
+00155e3c	b.eq	b.eq 0x00155e7c
+00155e40	ldp	ldp x19,x20,[sp]
+00155e44	ldp	ldp x21,x22,[sp, #0x10]

@@ -1,0 +1,2 @@
+0010bc80	processData	undefined __cdecl processData(_JNIEnv * param_1, _jobject * param_2, _jbyteArray * param_3, _jstring * param_4)
+0010c01c	processData	undefined __cdecl processData(_JNIEnv * param_1, _jobject * param_2, _jbyteArray * param_3, _jstring * param_4)

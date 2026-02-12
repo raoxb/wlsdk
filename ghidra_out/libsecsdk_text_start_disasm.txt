@@ -1,0 +1,80 @@
+00154040	udf	udf 0x0
+00155354	adrp	adrp x16,0x169000
+00155358	ldr	ldr x17,[x16, #0xd38]
+0015535c	add	add x16,x16,#0xd38
+00155360	br	br x17
+00155370	adrp	adrp x16,0x169000
+00155374	ldr	ldr x17,[x16, #0xd40]
+00155378	add	add x16,x16,#0xd40
+0015537c	br	br x17
+00155380	adrp	adrp x16,0x169000
+00155384	ldr	ldr x17,[x16, #0xd48]
+00155388	add	add x16,x16,#0xd48
+0015538c	br	br x17
+00155390	adrp	adrp x16,0x169000
+00155394	ldr	ldr x17,[x16, #0xd50]
+00155398	add	add x16,x16,#0xd50
+0015539c	br	br x17
+001553a0	adrp	adrp x16,0x169000
+001553a4	ldr	ldr x17,[x16, #0xd58]
+001553a8	add	add x16,x16,#0xd58
+001553ac	br	br x17
+001553b0	adrp	adrp x16,0x169000
+001553b4	ldr	ldr x17,[x16, #0xd60]
+001553b8	add	add x16,x16,#0xd60
+001553bc	br	br x17
+001553c0	adrp	adrp x16,0x169000
+001553c4	ldr	ldr x17,[x16, #0xd68]
+001553c8	add	add x16,x16,#0xd68
+001553cc	br	br x17
+001553d0	adrp	adrp x16,0x169000
+001553d4	ldr	ldr x17,[x16, #0xd70]
+001553d8	add	add x16,x16,#0xd70
+001553dc	br	br x17
+001553e0	adrp	adrp x16,0x169000
+001553e4	ldr	ldr x17,[x16, #0xd78]
+001553e8	add	add x16,x16,#0xd78
+001553ec	br	br x17
+001553f0	adrp	adrp x16,0x169000
+001553f4	ldr	ldr x17,[x16, #0xd80]
+001553f8	add	add x16,x16,#0xd80
+001553fc	br	br x17
+00155400	adrp	adrp x16,0x169000
+00155404	ldr	ldr x17,[x16, #0xd88]
+00155408	add	add x16,x16,#0xd88
+0015540c	br	br x17
+00155410	adrp	adrp x16,0x169000
+00155414	ldr	ldr x17,[x16, #0xd90]
+00155418	add	add x16,x16,#0xd90
+0015541c	br	br x17
+00155420	adrp	adrp x16,0x169000
+00155424	ldr	ldr x17,[x16, #0xd98]
+00155428	add	add x16,x16,#0xd98
+0015542c	br	br x17
+00155430	adrp	adrp x16,0x169000
+00155434	ldr	ldr x17,[x16, #0xda0]
+00155438	add	add x16,x16,#0xda0
+0015543c	br	br x17
+00155440	adrp	adrp x16,0x169000
+00155444	ldr	ldr x17,[x16, #0xda8]
+00155448	add	add x16,x16,#0xda8
+0015544c	br	br x17
+00155450	adrp	adrp x16,0x169000
+00155454	ldr	ldr x17,[x16, #0xdb0]
+00155458	add	add x16,x16,#0xdb0
+0015545c	br	br x17
+00155460	adrp	adrp x16,0x169000
+00155464	ldr	ldr x17,[x16, #0xdb8]
+00155468	add	add x16,x16,#0xdb8
+0015546c	br	br x17
+00155470	adrp	adrp x16,0x169000
+00155474	ldr	ldr x17,[x16, #0xdc0]
+00155478	add	add x16,x16,#0xdc0
+0015547c	br	br x17
+00155480	adrp	adrp x16,0x169000
+00155484	ldr	ldr x17,[x16, #0xdc8]
+00155488	add	add x16,x16,#0xdc8
+0015548c	br	br x17
+00156fd4	adrp	adrp x1,0x16b000
+00156fd8	str	str w0,[x1, #0x5d4]
+00156fdc	ret	ret

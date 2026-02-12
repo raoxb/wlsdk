@@ -1,0 +1,240 @@
+00155d08	sub	sub sp,sp,#0x40
+00155d0c	stp	stp x19,x20,[sp]
+00155d10	adrp	adrp x20,0x16b000
+00155d14	stp	stp x21,x22,[sp, #0x10]
+00155d18	stp	stp x23,x30,[sp, #0x20]
+00155d1c	ldrb	ldrb w0,[x20, #0x5d1]
+00155d20	add	add x19,x20,#0x5d1
+00155d24	cbz	cbz w0,0x00155da0
+00155d28	adrp	adrp x19,0x169000
+00155d2c	ldr	ldr x19,[x19, #0xe60]
+00155d30	add	add x19,x19,#0xd4
+00155d34	mov	mov x1,x19
+00155d38	mov	mov x0,x19
+00155d3c	bl	bl 0x0015fa34
+00155d40	mov	mov x1,x19
+00155d44	bl	bl 0x0015fa14
+00155d48	mov	mov x19,x0
+00155d4c	mov	mov x1,#0xd
+00155d50	bl	bl 0x0015fa14
+00155d54	mov	mov x20,x0
+00155d58	mov	mov x1,#0x1f
+00155d5c	mov	mov x0,x19
+00155d60	bl	bl 0x0015fa24
+00155d64	mov	mov x1,x0
+00155d68	mov	mov x0,x20
+00155d6c	bl	bl 0x0015fa34
+00155d70	mov	mov x20,x0
+00155d74	mov	mov x1,#0x7
+00155d78	mov	mov x0,x19
+00155d7c	bl	bl 0x0015fa14
+00155d80	mov	mov x1,x0
+00155d84	mov	mov x0,x20
+00155d88	bl	bl 0x0015fa14
+00155d8c	mov	mov x1,x0
+00155d90	tbnz	tbnz w1,#0x0,0x00155e60
+00155d94	bl	bl 0x001572c0
+00155d98	add	add sp,sp,#0x20
+00155d9c	b	b 0x00155e40
+00155da0	adrp	adrp x21,0x169000
+00155da4	ldr	ldr x21,[x21, #0xe60]
+00155da8	add	add x19,x19,x21
+00155dac	mov	mov x1,x19
+00155db0	mov	mov x0,x19
+00155db4	bl	bl 0x0015fa34
+00155db8	mov	mov x1,x19
+00155dbc	bl	bl 0x0015fa14
+00155dc0	mov	mov x19,x0
+00155dc4	mov	mov x1,#0xd
+00155dc8	bl	bl 0x0015fa14
+00155dcc	mov	mov x22,x0
+00155dd0	mov	mov x1,#0x1f
+00155dd4	mov	mov x0,x19
+00155dd8	bl	bl 0x0015fa24
+00155ddc	mov	mov x1,x0
+00155de0	mov	mov x0,x22
+00155de4	bl	bl 0x0015fa34
+00155de8	mov	mov x22,x0
+00155dec	mov	mov x1,#0x7
+00155df0	mov	mov x0,x19
+00155df4	bl	bl 0x0015fa14
+00155df8	mov	mov x1,x0
+00155dfc	mov	mov x0,x22
+00155e00	bl	bl 0x0015fa14
+00155e04	mov	mov x1,x0
+00155e08	tbz	tbz w1,#0x0,0x00155e54
+00155e0c	ldr	ldr x6,[x4, #0x10]
+00155e10	sub	sub sp,sp,#0x10
+00155e14	madd	madd w0,w0,w0,w0
+00155e18	ldr	ldr w4,0x155fc4
+00155e1c	sub	sub sp,sp,#0x10
+00155e20	ret	ret
+00155e24	adrp	adrp x19,0x169000
+00155e28	ldr	ldr x0,[x19, #0xe30]
+00155e2c	ldr	ldr x0,[x0]
+00155e30	str	str x0,[sp, #0x38]
+00155e34	ldr	ldr w0,[x0, #0x8c]
+00155e38	cmp	cmp w0,#0x5
+00155e3c	b.eq	b.eq 0x00155e7c
+00155e40	ldp	ldp x19,x20,[sp]
+00155e44	ldp	ldp x21,x22,[sp, #0x10]
+00155e48	ldp	ldp x23,x30,[sp, #0x20]
+00155e4c	add	add sp,sp,#0x40
+00155e50	ret	ret
+00155e54	bl	bl 0x001572c0
+00155e58	add	add sp,sp,#0x20
+00155e5c	b	b 0x00155e24
+00155e60	ldr	ldr x6,[x4, #0x10]
+00155e64	sub	sub sp,sp,#0x10
+00155e68	madd	madd w0,w0,w0,w0
+00155e6c	ldr	ldr w4,0x155fc4
+00155e70	sub	sub sp,sp,#0x10
+00155e74	ret	ret
+00155e7c	add	add x22,sp,#0x38
+00155e80	add	add x22,x21,x22
+00155e84	mov	mov x1,x22
+00155e88	mov	mov x0,x22
+00155e8c	bl	bl 0x0015fa34
+00155e90	mov	mov x1,x22
+00155e94	bl	bl 0x0015fa14
+00155e98	mov	mov x22,x0
+00155e9c	mov	mov x1,#0xd
+00155ea0	bl	bl 0x0015fa14
+00155ea4	mov	mov x23,x0
+00155ea8	mov	mov x1,#0x1f
+00155eac	mov	mov x0,x22
+00155eb0	bl	bl 0x0015fa24
+00155eb4	mov	mov x1,x0
+00155eb8	mov	mov x0,x23
+00155ebc	bl	bl 0x0015fa34
+00155ec0	mov	mov x23,x0
+00155ec4	mov	mov x1,#0x7
+00155ec8	mov	mov x0,x22
+00155ecc	bl	bl 0x0015fa14
+00155ed0	mov	mov x1,x0
+00155ed4	mov	mov x0,x23
+00155ed8	bl	bl 0x0015fa14
+00155edc	mov	mov x1,x0
+00155ee0	tbz	tbz w1,#0x0,0x00155f9c
+00155ee4	ldr	ldr x6,[x4, #0x10]
+00155ee8	sub	sub sp,sp,#0x10
+00155eec	madd	madd w0,w0,w0,w0
+00155ef0	ldr	ldr w4,0x155fc4
+00155ef4	sub	sub sp,sp,#0x10
+00155ef8	ret	ret
+00155efc	bl	bl 0x00156548
+00155f00	adrp	adrp x0,0x169000
+00155f04	ldr	ldr x0,[x0, #0xee0]
+00155f08	ldr	ldr x0,[x0, #0x8]
+00155f0c	add	add x21,x21,x0
+00155f10	mov	mov x1,x21
+00155f14	mov	mov x0,x21
+00155f18	bl	bl 0x0015fa34
+00155f1c	mov	mov x1,x21
+00155f20	bl	bl 0x0015fa14
+00155f24	mov	mov x21,x0
+00155f28	mov	mov x1,#0xd
+00155f2c	bl	bl 0x0015fa14
+00155f30	mov	mov x22,x0
+00155f34	mov	mov x1,#0x1f
+00155f38	mov	mov x0,x21
+00155f3c	bl	bl 0x0015fa24
+00155f40	mov	mov x1,x0
+00155f44	mov	mov x0,x22
+00155f48	bl	bl 0x0015fa34
+00155f4c	mov	mov x22,x0
+00155f50	mov	mov x1,#0x7
+00155f54	mov	mov x0,x21
+00155f58	bl	bl 0x0015fa14
+00155f5c	mov	mov x1,x0
+00155f60	mov	mov x0,x22
+00155f64	bl	bl 0x0015fa14
+00155f68	mov	mov x1,x0
+00155f6c	tbnz	tbnz w1,#0x0,0x00155fa8
+00155f70	bl	bl 0x001572c0
+00155f74	add	add sp,sp,#0x20
+00155f78	adrp	adrp x1,0x169000
+00155f7c	ldr	ldr x19,[x19, #0xe30]
+00155f80	ldr	ldr x1,[x1, #0xfd0]
+00155f84	ldr	ldr x0,[x19]
+00155f88	ldr	ldr x1,[x1]
+00155f8c	bl	bl 0x0015b444
+00155f90	mov	mov w0,#0x1
+00155f94	strb	strb w0,[x20, #0x5d1]
+00155f98	b	b 0x00155e40
+00155f9c	bl	bl 0x001572c0
+00155fa0	add	add sp,sp,#0x20
+00155fa4	b	b 0x00155efc
+00155fa8	ldr	ldr x6,[x4, #0x10]
+00155fac	sub	sub sp,sp,#0x10
+00155fb0	madd	madd w0,w0,w0,w0
+00155fb4	ldr	ldr w4,0x155fc4
+00155fb8	sub	sub sp,sp,#0x10
+00155fbc	ret	ret
+00155fc8	sub	sub sp,sp,#0x60
+00155fcc	stp	stp x19,x20,[sp]
+00155fd0	add	add x20,sp,#0x60
+00155fd4	str	str x30,[sp, #0x40]
+00155fd8	stp	stp x21,x22,[sp, #0x10]
+00155fdc	stp	stp x23,x24,[sp, #0x20]
+00155fe0	stp	stp x25,x26,[sp, #0x30]
+00155fe4	mov	mov x19,x0
+00155fe8	adrp	adrp x0,0x169000
+00155fec	str	str x1,[x20, #-0x8]!
+00155ff0	ldr	ldr x0,[x0, #0xe60]
+00155ff4	add	add x20,x20,x0
+00155ff8	mov	mov x1,x20
+00155ffc	mov	mov x0,x20
+00156000	bl	bl 0x0015fa34
+00156004	mov	mov x1,x20
+00156008	bl	bl 0x0015fa14
+0015600c	mov	mov x20,x0
+00156010	mov	mov x1,#0xd
+00156014	bl	bl 0x0015fa14
+00156018	mov	mov x21,x0
+0015601c	mov	mov x1,#0x1f
+00156020	mov	mov x0,x20
+00156024	bl	bl 0x0015fa24
+00156028	mov	mov x1,x0
+0015602c	mov	mov x0,x21
+00156030	bl	bl 0x0015fa34
+00156034	mov	mov x21,x0
+00156038	mov	mov x1,#0x7
+0015603c	mov	mov x0,x20
+00156040	bl	bl 0x0015fa14
+00156044	mov	mov x1,x0
+00156048	mov	mov x0,x21
+0015604c	bl	bl 0x0015fa14
+00156050	mov	mov x1,x0
+00156054	tbnz	tbnz w1,#0x0,0x001564d4
+00156058	bl	bl 0x001572c0
+0015605c	add	add sp,sp,#0x20
+00156060	cbz	cbz x19,0x001564b8
+00156064	adrp	adrp x22,0x169000
+00156068	adrp	adrp x0,0x169000
+0015606c	ldr	ldr x1,[x22, #0xe00]
+00156070	ldr	ldr x0,[x0, #0xe68]
+00156074	ldr	ldr x20,[x1]
+00156078	ldr	ldr x0,[x0]
+0015607c	add	add x20,x20,x0
+00156080	mov	mov x1,x20
+00156084	mov	mov x0,x20
+00156088	bl	bl 0x0015fa34
+0015608c	mov	mov x1,x20
+00156090	bl	bl 0x0015fa24
+00156094	mov	mov x1,x0
+00156098	mov	mov x20,x0
+0015609c	bl	bl 0x0015fa34
+001560a0	mov	mov x1,x20
+001560a4	bl	bl 0x0015fa14
+001560a8	mov	mov x20,x0
+001560ac	mov	mov x1,#0x11
+001560b0	bl	bl 0x0015fa24
+001560b4	mov	mov x21,x0
+001560b8	mov	mov x1,#0x29
+001560bc	mov	mov x0,x20
+001560c0	bl	bl 0x0015fa14
+001560c4	mov	mov x1,x0
+001560c8	mov	mov x0,x21
+001560cc	bl	bl 0x0015fa34
+001560d0	mov	mov x21,x0
